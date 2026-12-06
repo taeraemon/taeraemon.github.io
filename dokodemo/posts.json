@@ -10,5 +10,11 @@
     "date": "2026-11-19",
     "tag": "concept",
     "title": "Allan variance: 자이로 잡음을 기울기로 읽기"
+  },
+  {
+    "slug": "2026-12-06-1",
+    "date": "2026-12-06",
+    "tag": "book",
+    "title": "Graph Neural Network (GNN)"
   }
 ]
